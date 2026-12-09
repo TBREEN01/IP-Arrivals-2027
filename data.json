@@ -69,7 +69,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-08T11:32:52.702466-05:00"
+      "updated_at": "2026-12-08T21:07:34.654976-05:00"
     },
     "UA4599_09:43": {
       "flight": "UA4599",
@@ -344,7 +344,8 @@
           "Basic"
         ]
       },
-      "updated_at": "2026-12-08T11:32:52.702466-05:00"
+      "updated_at": "2026-12-08T11:32:52.702466-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "UA6262_14:05": {
       "flight": "UA6262",
@@ -827,7 +828,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-08T11:32:52.702466-05:00"
+      "updated_at": "2026-12-08T11:32:52.702466-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "UA6112_18:59": {
       "flight": "UA6112",
@@ -1544,10 +1546,11 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-08T11:32:52.702466-05:00"
+      "updated_at": "2026-12-08T11:32:52.702466-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     }
   },
-  "generated_at": "2026-12-08T11:32:52.702466-05:00",
+  "generated_at": "2026-12-08T21:07:34.654976-05:00",
   "date": "2026-07-08",
   "calls_made_this_run": 23
 }
