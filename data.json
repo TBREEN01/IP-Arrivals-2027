@@ -69,7 +69,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-11T23:08:13.908555-05:00"
+      "updated_at": "2026-12-12T14:39:45.746941-05:00"
     },
     "UA4599_09:43": {
       "flight": "UA4599",
@@ -145,7 +145,7 @@
       "flight": "UA6155",
       "airport": "PVD",
       "scheduled_time": "09:44",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "last_error": "Expecting value: line 1 column 1 (char 0)"
     },
     "AA5166_10:16": {
       "flight": "AA5166",
@@ -630,7 +630,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-11T23:08:13.908555-05:00"
+      "updated_at": "2026-12-12T14:39:45.746941-05:00"
     },
     "DL2314_16:29": {
       "flight": "DL2314",
@@ -1039,7 +1039,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-11T23:08:13.908555-05:00"
+      "updated_at": "2026-12-11T23:08:13.908555-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "DL2659_20:09": {
       "flight": "DL2659",
@@ -1184,8 +1185,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-11-22T05:16:55.900086-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-12T14:39:45.746941-05:00"
     },
     "AA1293_22:43": {
       "flight": "AA1293",
@@ -1471,7 +1471,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-11T23:08:13.908555-05:00"
+      "updated_at": "2026-12-11T23:08:13.908555-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "DL2064_23:57": {
       "flight": "DL2064",
@@ -1547,7 +1548,7 @@
       "last_error": "HTTP Error 429: Too Many Requests"
     }
   },
-  "generated_at": "2026-12-11T23:08:13.908555-05:00",
+  "generated_at": "2026-12-12T14:39:45.746941-05:00",
   "date": "2026-07-08",
   "calls_made_this_run": 23
 }
