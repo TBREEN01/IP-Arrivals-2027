@@ -69,7 +69,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-16T17:58:00.674996-05:00"
+      "updated_at": "2026-12-16T22:09:56.505884-05:00"
     },
     "UA4599_09:43": {
       "flight": "UA4599",
@@ -216,8 +216,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-09T09:50:28.792886-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-16T22:09:56.505884-05:00"
     },
     "KE091_10:20": {
       "flight": "KE091",
@@ -488,7 +487,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-16T17:58:00.674996-05:00"
+      "updated_at": "2026-12-16T22:09:56.505884-05:00"
     },
     "EY7_14:15": {
       "flight": "EY7",
@@ -754,8 +753,7 @@
           "Basic"
         ]
       },
-      "updated_at": "2026-12-16T10:54:36.356612-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-16T22:09:56.505884-05:00"
     },
     "DL113_17:00": {
       "flight": "DL113",
@@ -1112,8 +1110,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-15T23:59:20.343115-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-16T22:09:56.505884-05:00"
     },
     "AA4679_20:34": {
       "flight": "AA4679",
@@ -1330,7 +1327,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-16T17:58:00.674996-05:00"
+      "updated_at": "2026-12-16T17:58:00.674996-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "AA2566_22:57": {
       "flight": "AA2566",
@@ -1400,8 +1398,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-11-23T09:21:47.149023-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-16T22:09:56.505884-05:00"
     },
     "UA6142_23:46": {
       "flight": "UA6142",
@@ -1548,7 +1545,7 @@
       "last_error": "HTTP Error 429: Too Many Requests"
     }
   },
-  "generated_at": "2026-12-16T17:58:00.674996-05:00",
+  "generated_at": "2026-12-16T22:09:56.505884-05:00",
   "date": "2026-07-08",
   "calls_made_this_run": 23
 }
