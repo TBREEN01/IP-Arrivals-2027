@@ -69,7 +69,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-17T15:42:54.139959-05:00"
+      "updated_at": "2026-12-18T00:01:11.731337-05:00"
     },
     "UA4599_09:43": {
       "flight": "UA4599",
@@ -216,8 +216,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-17T04:55:51.741996-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-18T00:01:11.731337-05:00"
     },
     "KE091_10:20": {
       "flight": "KE091",
@@ -414,7 +413,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-17T15:42:54.139959-05:00"
+      "updated_at": "2026-12-17T15:42:54.139959-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "EK237_14:10": {
       "flight": "EK237",
@@ -629,7 +629,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-17T15:42:54.139959-05:00"
+      "updated_at": "2026-12-18T00:01:11.731337-05:00"
     },
     "DL2314_16:29": {
       "flight": "DL2314",
@@ -1038,7 +1038,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-17T15:42:54.139959-05:00"
+      "updated_at": "2026-12-17T15:42:54.139959-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "DL2659_20:09": {
       "flight": "DL2659",
@@ -1110,8 +1111,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-16T22:09:56.505884-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-18T00:01:11.731337-05:00"
     },
     "AA4679_20:34": {
       "flight": "AA4679",
@@ -1470,7 +1470,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-17T15:42:54.139959-05:00"
+      "updated_at": "2026-12-17T15:42:54.139959-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "DL2064_23:57": {
       "flight": "DL2064",
@@ -1546,7 +1547,7 @@
       "last_error": "HTTP Error 429: Too Many Requests"
     }
   },
-  "generated_at": "2026-12-17T18:57:10.248266-05:00",
+  "generated_at": "2026-12-18T00:01:11.731337-05:00",
   "date": "2026-07-08",
-  "calls_made_this_run": 0
+  "calls_made_this_run": 23
 }
