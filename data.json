@@ -69,7 +69,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-30T22:54:10.955244-05:00"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "UA4599_09:43": {
       "flight": "UA4599",
@@ -216,8 +216,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-29T22:07:49.707157-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "KE091_10:20": {
       "flight": "KE091",
@@ -414,8 +413,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-29T22:07:49.707157-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "EK237_14:10": {
       "flight": "EK237",
@@ -702,8 +700,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-27T04:19:26.679724-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "AA3771_17:00": {
       "flight": "AA3771",
@@ -970,8 +967,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-30T13:08:17.563551-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "TK081_19:55": {
       "flight": "TK081",
@@ -1258,8 +1254,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-28T13:10:46.725685-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "B61128_22:51": {
       "flight": "B61128",
@@ -1402,8 +1397,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-28T13:10:46.725685-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "UA6142_23:46": {
       "flight": "UA6142",
@@ -1473,8 +1467,7 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-29T22:07:49.707157-05:00",
-      "last_error": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-31T07:02:37.706455-05:00"
     },
     "DL2064_23:57": {
       "flight": "DL2064",
@@ -1550,7 +1543,7 @@
       "last_error": "HTTP Error 429: Too Many Requests"
     }
   },
-  "generated_at": "2026-12-30T22:54:10.955244-05:00",
+  "generated_at": "2026-12-31T07:02:37.706455-05:00",
   "date": "2026-07-08",
   "calls_made_this_run": 23
 }
