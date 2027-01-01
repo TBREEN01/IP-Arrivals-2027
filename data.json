@@ -69,7 +69,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-31T14:47:21.313418-05:00"
+      "updated_at": "2026-12-31T14:47:21.313418-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "UA4599_09:43": {
       "flight": "UA4599",
@@ -488,7 +489,8 @@
           "Live"
         ]
       },
-      "updated_at": "2026-12-31T14:47:21.313418-05:00"
+      "updated_at": "2026-12-31T14:47:21.313418-05:00",
+      "last_error": "HTTP Error 429: Too Many Requests"
     },
     "EY7_14:15": {
       "flight": "EY7",
@@ -1549,7 +1551,7 @@
       "last_error": "HTTP Error 429: Too Many Requests"
     }
   },
-  "generated_at": "2026-12-31T14:47:21.313418-05:00",
+  "generated_at": "2026-12-31T19:58:24.807475-05:00",
   "date": "2026-07-08",
   "calls_made_this_run": 23
 }
